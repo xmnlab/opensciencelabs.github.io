@@ -1,12 +1,12 @@
 ---
-title: Community Partners
+title: Community Initiatives
 description:
   "Discover community-led events, courses, resources, mentoring spaces, and
   practical opportunities shared by Open Science Labs members and partners."
 date: 2026-06-29
 authors: ["OSL Team"]
 template: community.html
-section_label: Community Partner Hub
+section_label: Community Initiatives
 page_theme: partnership
 hero_words: ["Discover", "Participate", "Contribute"]
 community:
@@ -130,12 +130,11 @@ community:
   #     description: "Feedback and guidance for open-source project work."
 ---
 
-# Community Partners
+# Community Initiatives
 
-Community Partners are people and groups from the Open Science Labs community
-who organize opportunities that help others learn, collaborate, build, mentor,
-and contribute. This hub is designed to make those opportunities easy to scan
-and easy to join.
+OSL Community Initiatives are **independently organized activities supported through the Open Science Labs community**. People and groups create opportunities to learn, collaborate, build, mentor, and contribute; OSL helps relevant initiatives gain visibility and connect with participants. **Organizers, not OSL, remain responsible for planning, promotion, delivery, participants, and outcomes.** Being listed does not make an initiative an official OSL activity or guarantee its quality or results.
+
+The directory makes these community-led opportunities easy to discover and join. OSL's support generally consists of listing and potentially reposting announcements, rather than managing activities on behalf of their organizers.
 
 The page supports several kinds of community-led opportunities:
 
@@ -150,7 +149,7 @@ The page supports several kinds of community-led opportunities:
 
 ## Mission and values
 
-Open Science Labs welcomes Community Partner initiatives that align with our
+Open Science Labs welcomes independent Community Initiatives that align with our
 mission of promoting open science and open-source technology through community
 collaboration, education, and project development.
 
@@ -159,10 +158,27 @@ learning, inclusivity, accessibility, ethical responsibility, community
 empowerment, sustainability, and constructive communication. You can learn more
 about these principles in the [Open Science Labs Formula](/about/formula/).
 
-## Participation expectations
+## Organizer responsibilities and boundaries
 
-Every opportunity listed here should provide clear information about the target
-audience, format, expected commitment, schedule, participation link, organizer,
-and any accessibility or location details. Community Partner initiatives should
-also follow the [OSL Code of Conduct](/about/coc/) and help keep spaces
-welcoming, respectful, inclusive, and safe for everyone.
+Each initiative must identify its organizer and provide accurate information about its purpose, audience, format, schedule or availability, participation link, and relevant accessibility details. Organizers are responsible for registration, communication with participants, content, logistics, delivery, and keeping OSL informed of changes. Activities shared through this program should respect the [OSL Code of Conduct](/about/coc/) and support welcoming, respectful participation.
+
+**Communications and branding must make the relationship clear:**
+
+- Organizers publish their own announcements on their own social media or organizational accounts. OSL **may repost or share** relevant announcements when capacity allows, but does not create or publish every initiative's announcements from official OSL accounts.
+- Describe the activity as **organized by its named organizer and supported by the OSL community**, not as an OSL-organized event. An initiative listing does not confer authority to speak for OSL.
+- In promotional graphics and announcements, place the OSL logo in a **Thanks**, **Acknowledgments**, or **Supporters** area alongside other supporting organizations, rather than presenting OSL as a principal organizer. Use of OSL branding must not imply sponsorship, ownership, or endorsement beyond the actual relationship.
+- Initiative organizers do not receive access to OSL's official social media accounts as part of this program.
+- Any exception involving official OSL co-organization, financial commitments, or representation as an OSL activity must be explicitly agreed in advance with the Executive Director or an authorized delegate.
+
+Suggested description:
+
+> This activity is independently organized by [Organizer] and supported through the Open Science Labs Community Initiatives Program. The organizer is responsible for its planning and delivery.
+
+## Suggesting and maintaining an initiative
+
+Share a request in the **#community-initiatives** channel on [OSL Discord](/discord/), including your name, initiative description, intended audience, schedule, links, and how participants can join. The volunteer coordinator reviews alignment with OSL's mission, asks for missing information, provides feedback, and maintains the listing. Acceptance is based on relevance and clear responsibilities, not a promise that OSL will run the activity.
+
+OSL periodically reviews listed initiatives, normally **every three months**, to keep information accurate. Organizers may be contacted to confirm activity or correct information. Inactive or unreachable initiatives may be removed from active listings after reasonable follow-up; completed events may be shown as past activities, and accessible evergreen resources can remain listed even without frequent updates.
+
+For questions about the process, see the [Community Initiatives Coordinator role and workflow](/partnership/community/coordinator/).
+
