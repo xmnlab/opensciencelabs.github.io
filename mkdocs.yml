@@ -64,7 +64,9 @@ nav:
       - Overview: "partnership/index.md"
       - Ambassadors Program: "partnership/ambassadors/index.md"
       - Partners: "partnership/partners/index.md"
-      - Community Partners: "partnership/community/index.md"
+      - Community Initiatives:
+          - Overview: "partnership/community/index.md"
+          - Volunteer Coordinator: "partnership/community/coordinator/index.md"
   - Learning:
       - Overview: learning/index.md
   - Consulting: consulting/index.md
